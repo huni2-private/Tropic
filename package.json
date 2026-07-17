@@ -1,0 +1,39 @@
+{
+  "name": "tropic",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "seed": "tsx scripts/seed.ts",
+    "index": "tsx scripts/index.ts",
+    "setup:opensearch": "tsx scripts/setup-opensearch-index.ts",
+    "auto-tag": "tsx scripts/auto-tag.ts"
+  },
+  "dependencies": {
+    "next": "15.5.20",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "pg": "^8.13.1",
+    "@opensearch-project/opensearch": "^2.13.0",
+    "zustand": "^5.0.2",
+    "next-auth": "^4.24.11",
+    "antd": "^5.22.5",
+    "@ant-design/nextjs-registry": "^1.0.2",
+    "@anthropic-ai/sdk": "^0.32.1"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/pg": "^8.11.10",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.20",
+    "tsx": "^4.19.2",
+    "tailwindcss": "^4",
+    "@tailwindcss/postcss": "^4"
+  }
+}
